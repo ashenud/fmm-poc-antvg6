@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scholarship Network - AntV G6</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- AntV G6 -->
+    <script src="https://gw.alipayobjects.com/os/lib/antv/g6/4.8.24/dist/g6.min.js"></script>
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <h1>📊 Scholarship Network - AntV G6</h1>
+        <div class="controls">
+          <button id="fitView" class="btn">Fit View</button>
+          <button id="toggleFisheye" class="btn">Fisheye: OFF</button>
+          <button id="toggleTooltip" class="btn">Tooltip: ON</button>
+          <select id="layoutType" class="select">
+            <option value="radial">Radial Layout</option>
+            <option value="circular">Circular Layout</option>
+            <option value="force">Force Layout</option>
+            <option value="dagre">Dagre Layout</option>
+          </select>
+          <select id="highlightCategory" class="select">
+            <option value="">Filter Category</option>
+            <option value="Gender">Gender</option>
+            <option value="Religion">Religion</option>
+            <option value="Military Association">Military</option>
+            <option value="GPA">GPA</option>
+            <option value="Ethnicity">Ethnicity</option>
+            <option value="Wins">Wins</option>
+          </select>
+        </div>
+      </header>
+      <div id="container"></div>
+      <div class="legend">
+        <h3>Node Types</h3>
+        <div class="legend-item">
+          <span class="color-box" style="background: linear-gradient(135deg, #ff6b9d, #c44569)"></span>
+          <span>Root (Central)</span>
+        </div>
+        <div class="legend-item">
+          <span class="color-box" style="background: linear-gradient(135deg, #a29bfe, #6c5ce7)"></span>
+          <span>Category</span>
+        </div>
+        <div class="legend-item">
+          <span class="color-box" style="background: linear-gradient(135deg, #ff9ff3, #ff6b9d)"></span>
+          <span>Subcategory</span>
+        </div>
+        <div class="legend-item">
+          <span class="color-box" style="background: linear-gradient(135deg, #ffc8dd, #ff9ff3)"></span>
+          <span>Leaf Node</span>
+        </div>
+        <div class="legend-item">
+          <span class="color-box" style="background: #74b9ff"></span>
+          <span>Value Badge</span>
+        </div>
+      </div>
+      <div id="tooltip" class="tooltip"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
